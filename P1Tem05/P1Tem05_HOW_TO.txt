@@ -1,0 +1,37 @@
+CZLONKOWIE ZESPOLU: Szymon Pierz - podstawowa obsluga CSV, walidacja danych i wykres boxplot; Kamila Węglarz - zadania opisane na koncu pliku.
+
+TEMAT
+5) Wykonanie wykresu boxplot przy uzyciu pandas i matplotlib.
+
+WYMAGANIA
+Python 3 oraz moduly wymienione w pliku P1Tem05_requirements.txt.
+Program jest napisany w prostym stylu i mozna go otworzyc oraz uruchomic w Geany.
+
+URUCHOMIENIE W GEANY
+1. Otworz w Geany plik P1Tem05.py.
+2. Upewnij sie, ze Python oraz wymagane moduly sa zainstalowane.
+3. Wybierz Budowanie -> Wykonaj albo nacisnij F5.
+4. Kliknij przycisk "Wczytaj dane CSV".
+5. Wybierz P1Tem05_dodatki.csv albo inny plik CSV.
+6. Program pobierze kolumny liczbowe i wyswietli dla nich wykres boxplot.
+
+FORMAT DANYCH WEJSCIOWYCH
+Pierwszy wiersz pliku CSV zawiera nazwy kolumn.
+Kolejne wiersze zawieraja liczby oddzielone przecinkami.
+Przyklad znajduje sie w pliku P1Tem05_dodatki.csv.
+Kolumny tekstowe sa pomijane. Plik musi zawierac przynajmniej jedna kolumne liczbowa.
+
+WYNIK
+Program otwiera okno, pozwala wybrac plik i wyswietla wykres boxplot.
+Wykres pokazuje mediane, kwartyle, zakres typowych wartosci i wartosci odstajace.
+
+URUCHOMIENIE W APLIKACJI STAT4U_2026
+Pliki nalezy umiescic w katalogu src/App2026N/T05 szablonu.
+Glowna aplikacja wywoluje funkcje eXecute(*lista_parametrow) z pliku P1Tem05.py.
+Modul pomocniczy jest ladowany poleceniem importu wzglednego zaczynajacym sie od "from .".
+
+DO WYKONANIA PRZEZ DRUGA OSOBE (POZOSTALA OKOLO 1/3 PROJEKTU)
+1. Dodac mozliwosc recznego wpisania danych bez wybierania pliku CSV.
+2. Dodac przycisk zapisujacy gotowy wykres do pliku PNG.
+3. Dodac wybor kolumn, ktore maja pojawic sie na wykresie.
+4. Wykonac test koncowy w calej aplikacji Stat4U_2026 i przygotowac archiwum o nazwie wymaganej przez prowadzacego.
